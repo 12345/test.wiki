@@ -1,4 +1,4 @@
 # Welcome to the test wiki!
-これはwikiページです。
-あいうえお
-かきく
+* これはwikiページです。
+* あいうえお
+* かきく
